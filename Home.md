@@ -2,7 +2,6 @@
 Welcome to the Campaign-SDK wiki!
 
 # Study
-## git, github 
-[[GooSeng 정리 |study.git.GooSeng.md]]  
-[[hyeongyun0916 정리 |study.git.hyeongyun0916 .md]]  
-[[Youmin-Kim정리 |study.git.Youmin-Kim.md]]  
+[[git 정리 |study.git.md]]  
+[[github 정리 |study.git.github.md]]  
+[[kotlin 정리 |study.git.kotlin.md]]  
