@@ -1,6 +1,6 @@
 # Jenkins 
 ## Introduction
 
-# Installation
+## Installation
 
-# Configuration
+## Configuration
