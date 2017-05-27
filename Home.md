@@ -7,3 +7,4 @@ Welcome to the Campaign-SDK wiki!
 [[github 정리 |study.github.md]]  
 [[kotlin 정리 |study.kotlin.md]]  
 [[Jenkins 정리 | study.jenkins.md]]
+[MVC MVVM MVP 패턴 정리] (http://tosslab.github.io/android/2015/03/01/01.Android-mvc-mvvm-mvp)
